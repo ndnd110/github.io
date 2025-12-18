@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>암기용 플래시카드</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>암기용 플래시카드</h1>
+    <p class="subtitle">암기(2초+발음) → 테스트(전체 제출) → 결과/오답 → Good job!</p>
+
+    <div class="card">
+      <div class="mode" id="modeText">대기 (시작 버튼 클릭)</div>
+      <div class="word" id="wordText">-</div>
+      <div class="meaning" id="meaningText"></div>
+    </div>
+
+    <div class="buttons">
+      <button id="startBtn">시작</button>
+      <button id="submitBtn" disabled>제출</button>
+    </div>
+
+    <div class="progress" id="progressText">0 / 5</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
